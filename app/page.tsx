@@ -40,7 +40,7 @@ const brandImages = [
 const founderSchema = {
   "@type": "Person",
   "name": "Gaspard David",
-  "jobTitle": "Fondateur",
+  "jobTitle": "Président",
   "sameAs": ["https://www.linkedin.com/in/gaspardv/"],
 };
 
@@ -49,6 +49,8 @@ const organizationSchema = {
   "@type": "Organization",
   "@id": ORG_ID,
   "name": BRAND_NAME,
+  "legalName": "RUSHH",
+  "vatID": "FR61133778407",
   "alternateName": BRAND_SHORT,
   "url": SITE,
   "logo": LOGO_URL,
@@ -57,9 +59,9 @@ const organizationSchema = {
   "email": "hello@rushh.fr",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "13 Rue du Brise Lames",
-    "addressLocality": "Anglet",
-    "postalCode": "64600",
+    "streetAddress": "138 avenue Victor Hugo",
+    "addressLocality": "Paris",
+    "postalCode": "75116",
     "addressCountry": "FR",
   },
   "contactPoint": [
@@ -90,9 +92,9 @@ const localBusinessSchema = {
   "email": "hello@rushh.fr",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "13 Rue du Brise Lames",
-    "addressLocality": "Anglet",
-    "postalCode": "64600",
+    "streetAddress": "138 avenue Victor Hugo",
+    "addressLocality": "Paris",
+    "postalCode": "75116",
     "addressCountry": "FR",
   },
   "contactPoint": [

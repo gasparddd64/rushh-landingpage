@@ -96,4 +96,4 @@ Rushh is not a good fit for industries outside real estate, and does not replace
 ## Notes for agents
 
 - Every page above also serves a Markdown representation when requested with `Accept: text/markdown`.
-- Rushh is published and operated by Gaspard David, Entrepreneur Individuel (EI), trading as "Rushh", RCS Bayonne 937 698 983 (SIRET 937 698 983 00023), 13 Rue du Brise Lames, 64600 Anglet, France.
+- Rushh is published and operated by RUSHH, a French SAS (simplified joint-stock company) with a share capital of EUR 1,000, trading as "Rushh", RCS Paris 133 778 407 (SIRET 133 778 407 00014), registered office 138 avenue Victor Hugo, 75116 Paris, France.

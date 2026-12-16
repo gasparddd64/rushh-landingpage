@@ -7,7 +7,7 @@ export const PRIVACY: LegalDoc = {
   "eyebrow": "Légal",
   "title": "Politique de confidentialité",
   "lead": "Comment Rushh collecte, utilise et protège les données à caractère personnel.",
-  "updated": "Dernière mise à jour : 4 novembre 2026",
+  "updated": "Dernière mise à jour : 16 décembre 2026",
   "sections": [
     {
       "id": "section-1",
@@ -41,28 +41,24 @@ export const PRIVACY: LegalDoc = {
               "Rushh"
             ],
             [
-              "Éditeur",
-              "Gaspard David — Entrepreneur individuel (EI)"
+              "Société",
+              "RUSHH, SAS au capital de 1 000 €, représentée par son Président, Gaspard David"
             ],
             [
               "Immatriculation",
-              "RCS de Bayonne — 937 698 983"
+              "RCS de Paris — 133 778 407"
             ],
             [
               "SIRET",
-              "937 698 983 00023"
+              "133 778 407 00014"
             ],
             [
-              "Adresse",
-              "13 rue du Brise-Lames, 64600 Anglet, France"
+              "Siège social",
+              "138 avenue Victor Hugo, 75116 Paris, France"
             ],
             [
               "Contact",
               "hello@rushh.fr"
-            ],
-            [
-              "Téléphone",
-              "+33 6 71 80 37 11"
             ]
           ]
         },

@@ -34,7 +34,7 @@ describe('cohérence après audit', () => {
     const markdown = getMarkdownPage('/privacy')!.markdown;
     expect(markdown).toContain('Google Analytics');
     expect(markdown).toContain("ne doit pas être activé avant que l'utilisateur ait exprimé son choix");
-    expect(markdown).toContain('Dernière mise à jour : 4 novembre 2026');
+    expect(markdown).toContain('Dernière mise à jour : 16 décembre 2026');
     expect(markdown).not.toContain("n'utilise aucun outil");
   });
   it('conserve les dates de publication et les deux formats pour les 52 articles', () => {

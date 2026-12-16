@@ -15,34 +15,50 @@ export const MENTIONS: LegalDoc = {
       "blocks": [
         {
           "t": "p",
-          "text": "Le site internet [https://www.rushh.fr](https://www.rushh.fr) est édité par Gaspard David, Entrepreneur Individuel (EI), exerçant sous le nom commercial Rushh."
+          "text": "Le site internet [https://www.rushh.fr](https://www.rushh.fr) est édité par la société RUSHH, société par actions simplifiée (SAS) au capital de 1 000 €, exerçant sous le nom commercial Rushh."
         },
         {
           "t": "dl",
           "items": [
             [
-              "SIREN",
-              "937 698 983"
+              "Dénomination",
+              "RUSHH"
             ],
             [
-              "SIRET",
-              "937 698 983 00023"
+              "Forme juridique",
+              "SAS, société par actions simplifiée"
+            ],
+            [
+              "Capital social",
+              "1 000 €"
+            ],
+            [
+              "SIREN",
+              "133 778 407"
+            ],
+            [
+              "SIRET (siège)",
+              "133 778 407 00014"
             ],
             [
               "Immatriculation",
-              "RCS de Bayonne"
+              "RCS de Paris"
             ],
             [
-              "Adresse",
-              "13 Rue du Brise Lames, 64600 Anglet, France"
+              "TVA intracommunautaire",
+              "FR61133778407"
+            ],
+            [
+              "Siège social",
+              "138 avenue Victor Hugo, 75116 Paris, France"
+            ],
+            [
+              "Président",
+              "Gaspard David"
             ],
             [
               "Email",
               "[hello@rushh.fr](mailto:hello@rushh.fr)"
-            ],
-            [
-              "Téléphone",
-              "[+33 6 71 80 37 11](tel:+33671803711)"
             ]
           ]
         }
@@ -55,7 +71,7 @@ export const MENTIONS: LegalDoc = {
       "blocks": [
         {
           "t": "p",
-          "text": "Le directeur de la publication est Gaspard David."
+          "text": "Le directeur de la publication est Gaspard David, Président de la société RUSHH."
         }
       ]
     },

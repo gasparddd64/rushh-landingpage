@@ -59,10 +59,11 @@ export default function AboutPage() {
           <section className="cgv-article">
             <h2>Qui édite Rushh</h2>
             <p>
-              Rushh est édité par Gaspard David, Entrepreneur Individuel (EI), exerçant sous le
-              nom commercial « Rushh », immatriculé au RCS de Bayonne sous le numéro
-              937 698 983 (SIRET 937 698 983 00023). L&apos;établissement est situé
-              13 Rue du Brise Lames, 64600 Anglet, France.
+              Rushh est édité par la société RUSHH, SAS au capital de 1 000 €, exerçant sous le
+              nom commercial « Rushh », immatriculée au RCS de Paris sous le numéro
+              133 778 407 (SIRET 133 778 407 00014). Son siège social est situé
+              138 avenue Victor Hugo, 75116 Paris, France. La société est représentée par son
+              Président, Gaspard David.
             </p>
           </section>
 
@@ -102,7 +103,7 @@ export default function AboutPage() {
             <p>
               Email : <a href="mailto:hello@rushh.fr">hello@rushh.fr</a>
               <br />
-              Adresse : 13 Rue du Brise Lames, 64600 Anglet, France
+              Adresse : 138 avenue Victor Hugo, 75116 Paris, France
             </p>
           </section>
         </div>

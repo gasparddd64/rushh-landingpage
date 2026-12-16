@@ -3,10 +3,10 @@ import type { LegalDoc } from "./types";
 export const CGV: LegalDoc = {
   "path": "/cgv",
   "metaTitle": "Conditions Générales de Vente | Rushh",
-  "metaDescription": "Conditions Générales de Vente de Rushh, version du 4 novembre 2026 : prestations, tarifs, durée, données, responsabilité.",
+  "metaDescription": "Conditions Générales de Vente de Rushh, version du 16 décembre 2026 : prestations, tarifs, durée, données, responsabilité.",
   "eyebrow": "Légal",
   "title": "Conditions Générales de Vente",
-  "updated": "Version du 4 novembre 2026",
+  "updated": "Version du 16 décembre 2026",
   "sectionPrefix": "Article",
   "sections": [
     {
@@ -16,7 +16,7 @@ export const CGV: LegalDoc = {
       "blocks": [
         {
           "t": "p",
-          "text": "Les présentes Conditions Générales de Vente (« CGV ») régissent les prestations fournies par **Gaspard DAVID**, entrepreneur individuel exerçant sous le nom commercial **Rushh**, immatriculé au RCS de Bayonne sous le numéro 937 698 983, SIRET 937 698 983 00023, établi au 13 rue du Brise-Lames, 64600 Anglet, France."
+          "text": "Les présentes Conditions Générales de Vente (« CGV ») régissent les prestations fournies par la société **RUSHH**, société par actions simplifiée au capital de 1 000 €, exerçant sous le nom commercial **Rushh**, immatriculée au RCS de Paris sous le numéro 133 778 407, SIRET 133 778 407 00014, dont le siège social est situé au 138 avenue Victor Hugo, 75116 Paris, France, représentée par son Président, Gaspard David."
         },
         {
           "t": "p",
@@ -225,7 +225,7 @@ export const CGV: LegalDoc = {
         },
         {
           "t": "strong",
-          "text": "LORSQUE LES PARTIES ONT TOUTES CONTRACTÉ EN QUALITÉ DE COMMERÇANT ET QUE LES CONDITIONS DE L'ARTICLE 48 DU CODE DE PROCÉDURE CIVILE SONT RÉUNIES, COMPÉTENCE TERRITORIALE EXCLUSIVE EST ATTRIBUÉE AU TRIBUNAL DE COMMERCE DE BAYONNE, SOUS RÉSERVE DES DISPOSITIONS IMPÉRATIVES APPLICABLES."
+          "text": "LORSQUE LES PARTIES ONT TOUTES CONTRACTÉ EN QUALITÉ DE COMMERÇANT ET QUE LES CONDITIONS DE L'ARTICLE 48 DU CODE DE PROCÉDURE CIVILE SONT RÉUNIES, COMPÉTENCE TERRITORIALE EXCLUSIVE EST ATTRIBUÉE AU TRIBUNAL DE COMMERCE DE PARIS, SOUS RÉSERVE DES DISPOSITIONS IMPÉRATIVES APPLICABLES."
         },
         {
           "t": "p",

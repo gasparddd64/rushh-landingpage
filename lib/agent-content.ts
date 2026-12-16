@@ -73,7 +73,7 @@ Rushh conçoit et déploie le Standard téléphonique IA pensé pour l'immobilie
 
 ## Qui édite Rushh
 
-Rushh est édité par Gaspard David, Entrepreneur Individuel (EI), exerçant sous le nom commercial « Rushh », immatriculé au RCS de Bayonne sous le numéro 937 698 983 (SIRET 937 698 983 00023). L'établissement est situé 13 Rue du Brise Lames, 64600 Anglet, France.
+Rushh est édité par la société RUSHH, SAS au capital de 1 000 €, exerçant sous le nom commercial « Rushh », immatriculée au RCS de Paris sous le numéro 133 778 407 (SIRET 133 778 407 00014). Son siège social est situé 138 avenue Victor Hugo, 75116 Paris, France. La société est représentée par son Président, Gaspard David.
 
 ## Notre mission
 
@@ -90,7 +90,7 @@ Les informations recueillies pendant les appels sont utilisées uniquement pour 
 ## Contact
 
 - Email : hello@rushh.fr
-- Adresse : 13 Rue du Brise Lames, 64600 Anglet, France
+- Adresse : 138 avenue Victor Hugo, 75116 Paris, France
 `,
   },
   "/contact": {
@@ -102,7 +102,7 @@ Une question sur le Standard Rushh, une démo à organiser, ou un point sur un d
 ## Coordonnées
 
 - Email : hello@rushh.fr
-- Adresse : 13 Rue du Brise Lames, 64600 Anglet, France
+- Adresse : 138 avenue Victor Hugo, 75116 Paris, France
 
 ## Réserver un échange
 
@@ -110,7 +110,7 @@ Pour réserver une démonstration du Standard Rushh, utilisez le bouton « Rése
 
 ## Éditeur
 
-Rushh est édité par Gaspard David, Entrepreneur Individuel (EI), immatriculé au RCS de Bayonne sous le numéro 937 698 983 (SIRET 937 698 983 00023).
+Rushh est édité par la société RUSHH, SAS au capital de 1 000 €, immatriculée au RCS de Paris sous le numéro 133 778 407 (SIRET 133 778 407 00014), dont le siège social est situé 138 avenue Victor Hugo, 75116 Paris, France.
 
 ## Autres ressources
 
