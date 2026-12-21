@@ -104,6 +104,12 @@ export const ARTICLE_PHOTOS: Record<string, ArticlePhoto> = {
     alt: "Casque audio posé sur un bureau, à côté d'une souris et d'un coffret en bois." },
   "/ressources/appels-simultanes-annonce-immobiliere": { src: "/ressources/photos/appels-simultanes-annonce-immobiliere.jpg", width: 1920, height: 1008,
     alt: "Mains tenant un smartphone devant un poste de travail flou en arrière-plan." },
+  "/ressources/pige-telephonique-interdite-mandats-appels-entrants": { src: "/ressources/photos/pige-telephonique-interdite-mandats-appels-entrants.jpg", width: 1920, height: 1008,
+    alt: "Entrée lumineuse d'un logement avec porte blanche vitrée, escalier en bois et miroir rond." },
+  "/ressources/rappeler-prospect-apres-appel-agence-immobiliere": { src: "/ressources/photos/rappeler-prospect-apres-appel-agence-immobiliere.jpg", width: 1920, height: 1008,
+    alt: "Carnet ouvert, stylo et smartphone posés sur une table en bois éclairée par le soleil." },
+  "/ressources/annoncer-ia-telephone-agence-immobiliere": { src: "/ressources/photos/annoncer-ia-telephone-agence-immobiliere.jpg", width: 1920, height: 1008,
+    alt: "Microphone argenté d'inspiration ancienne sur un fond violet doux." },
 };
 
 /**

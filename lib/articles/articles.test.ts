@@ -218,12 +218,12 @@ describe("guide-specific requirements", () => {
 describe("catalogue /ressources (le Blog)", () => {
   const md = getMarkdownPage("/ressources")?.markdown ?? "";
 
-  it("is a known route with a Markdown mirror, one H1, and links to all fifty-two publications", () => {
+  it("is a known route with a Markdown mirror, one H1, and links to all fifty-five publications", () => {
     expect(isKnownRoute("/ressources")).toBe(true);
     expect(md.match(/^# /gm)).toHaveLength(1);
     expect(md).toContain("# Le Blog Rushh");
-    expect(ARTICLES).toHaveLength(52);
-    expect(CATALOGUE).toHaveLength(52);
+    expect(ARTICLES).toHaveLength(55);
+    expect(CATALOGUE).toHaveLength(55);
     for (const e of CATALOGUE) expect(md).toContain(`(https://www.rushh.fr${e.path})`);
     expect(sitemap().map((e) => e.url)).toContain("https://www.rushh.fr/ressources");
   });
@@ -234,12 +234,13 @@ describe("catalogue /ressources (le Blog)", () => {
     expect(CATALOGUE.map((e) => e.path)).toContain(FEATURED_PATH);
   });
 
-  it("offers the three filters: all (52), guides (45), comparatifs (7)", () => {
+  it("offers the three filters: all (55), guides (48), comparatifs (7)", () => {
     expect(CATEGORIES.map((c) => c.label)).toEqual(["Guides & conseils", "Comparatifs"]);
     const by = (c: string) => CATALOGUE.filter((e) => e.category === c).map((e) => e.path).sort();
     expect(by("guides")).toEqual([
       "/ressources/agent-vocal-ia-appels-coproprietaires",
       "/ressources/agent-vocal-ia-immobilier",
+      "/ressources/annoncer-ia-telephone-agence-immobiliere",
       "/ressources/appel-vendeur-estimation-immobiliere",
       "/ressources/appels-agence-immobiliere-soir-week-end",
       "/ressources/appels-annonces-seloger-portails-immobiliers",
@@ -259,9 +260,11 @@ describe("catalogue /ressources (le Blog)", () => {
       "/ressources/ia-telephone-appels-locataires",
       "/ressources/messages-repondeur-agence-immobiliere",
       "/ressources/permanence-telephonique-agence-immobiliere",
+      "/ressources/pige-telephonique-interdite-mandats-appels-entrants",
       "/ressources/prise-rendez-vous-ia-immobilier",
       "/ressources/qualification-appels-vendeurs-acquereurs",
       "/ressources/qualifier-appels-locataires-bailleurs",
+      "/ressources/rappeler-prospect-apres-appel-agence-immobiliere",
       "/ressources/receptionniste-ia-agence-immobiliere",
       "/ressources/rentabilite-standard-telephonique-ia-agence-immobiliere",
       "/ressources/renvoi-appel-ou-decroche-ia-immobilier",
@@ -414,8 +417,8 @@ describe("refonte éditoriale : règles communes aux pages au texte réécrit", 
   const bare = ARTICLES.filter((x) => x.bare && !PROTECTED.has(x.path));
   const wc = (md: string) => md.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").split(/\s+/).length;
 
-  it("covers the 35 rewritten pages (19 guides/comparisons + Joe AI + 15 new pages of 16 November), all articles being now in the new format", () => {
-    expect(bare).toHaveLength(35);
+  it("covers the 38 rewritten pages (19 guides/comparisons + Joe AI + 15 new pages of 16 November + 3 of 21 December), all articles being now in the new format", () => {
+    expect(bare).toHaveLength(38);
     expect(ARTICLES.every((x) => x.bare)).toBe(true);
   });
 

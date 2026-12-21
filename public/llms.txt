@@ -88,6 +88,9 @@ Rushh is not a good fit for industries outside real estate, and does not replace
 - Guide, keeping the agency's phone number with an AI switchboard (immediate or conditional forwarding): https://www.rushh.fr/ressources/standard-ia-conserver-numero-immobilier
 - Guide, natural-sounding AI voice on the phone: criteria to avoid callers hanging up: https://www.rushh.fr/ressources/voix-ia-naturelle-agence-immobiliere
 - Guide, call peaks after a listing: answering several buyers at the same time: https://www.rushh.fr/ressources/appels-simultanes-annonce-immobiliere
+- Guide, phone cold calling ban since 11 August 2026: winning listing mandates through inbound calls: https://www.rushh.fr/ressources/pige-telephonique-interdite-mandats-appels-entrants
+- Guide, can a French real-estate agency call back someone who called it: https://www.rushh.fr/ressources/rappeler-prospect-apres-appel-agence-immobiliere
+- Guide, telling callers they are speaking to an AI (EU AI Act, article 50): https://www.rushh.fr/ressources/annoncer-ia-telephone-agence-immobiliere
 - Terms of sale (CGV): https://www.rushh.fr/cgv
 - Legal notice (publisher, hosting): https://www.rushh.fr/mentions-legales
 - Privacy: https://www.rushh.fr/privacy
