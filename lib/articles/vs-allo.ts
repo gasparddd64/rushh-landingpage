@@ -9,7 +9,7 @@ export const vsAllo: Article = {
     src: "/ressources/vs-allo-logos-v2.png",
     width: 1600,
     height: 840,
-    alt: "Illustration : le logo de Rushh face au nom d'Allo, pour comparer deux réponses aux appels pour les agents et les agences immobilières.",
+    alt: "Illustration : les logos de Rushh et d'Allo face à face, pour comparer deux réponses aux appels pour les agents et les agences immobilières.",
   },
   title: "Rushh ou Allo : comparer pour une agence immobilière",
   description:

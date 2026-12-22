@@ -9,7 +9,7 @@ export const vsRingover: Article = {
     src: "/ressources/vs-ringover-logos-v2.png",
     width: 1600,
     height: 840,
-    alt: "Illustration : le logo de Rushh face au nom de Ringover, pour comparer deux réponses téléphoniques par IA pour les agences immobilières.",
+    alt: "Illustration : les logos de Rushh et de Ringover face à face, pour comparer deux réponses téléphoniques par IA pour les agences immobilières.",
   },
   title: "Rushh ou Ringover (Airo) : comparer pour une agence immobilière",
   description:

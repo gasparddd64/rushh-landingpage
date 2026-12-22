@@ -9,7 +9,7 @@ export const vsAircall: Article = {
     src: "/ressources/vs-aircall-logos-v2.png",
     width: 1600,
     height: 840,
-    alt: "Illustration : le logo de Rushh face au nom d'Aircall, pour comparer deux réponses téléphoniques par IA pour les agences immobilières.",
+    alt: "Illustration : les logos de Rushh et d'Aircall face à face, pour comparer deux réponses téléphoniques par IA pour les agences immobilières.",
   },
   title: "Rushh ou Aircall : comparer pour une agence immobilière",
   description:
