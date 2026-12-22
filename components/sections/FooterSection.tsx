@@ -62,6 +62,9 @@ export function FooterSection() {
               <Link href="/vs/fonio">Rushh vs Fonio</Link>
               <Link href="/vs/volubilimo">Rushh vs Volubilimo</Link>
               <Link href="/vs/tala">Rushh vs Tala</Link>
+              <Link href="/vs/aircall">Rushh vs Aircall</Link>
+              <Link href="/vs/ringover">Rushh vs Ringover</Link>
+              <Link href="/vs/allo">Rushh vs Allo</Link>
             </nav>
           </div>
 

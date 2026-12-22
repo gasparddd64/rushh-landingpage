@@ -275,6 +275,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: 'https://www.rushh.fr/vs/aircall',
+      lastModified: new Date('2026-12-22'),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
+      url: 'https://www.rushh.fr/vs/ringover',
+      lastModified: new Date('2026-12-22'),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
+      url: 'https://www.rushh.fr/vs/allo',
+      lastModified: new Date('2026-12-22'),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
       url: 'https://www.rushh.fr/vs/tala',
       lastModified: new Date('2026-11-16'),
       changeFrequency: 'monthly',

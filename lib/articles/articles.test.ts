@@ -218,12 +218,12 @@ describe("guide-specific requirements", () => {
 describe("catalogue /ressources (le Blog)", () => {
   const md = getMarkdownPage("/ressources")?.markdown ?? "";
 
-  it("is a known route with a Markdown mirror, one H1, and links to all fifty-five publications", () => {
+  it("is a known route with a Markdown mirror, one H1, and links to all fifty-eight publications", () => {
     expect(isKnownRoute("/ressources")).toBe(true);
     expect(md.match(/^# /gm)).toHaveLength(1);
     expect(md).toContain("# Le Blog Rushh");
-    expect(ARTICLES).toHaveLength(55);
-    expect(CATALOGUE).toHaveLength(55);
+    expect(ARTICLES).toHaveLength(58);
+    expect(CATALOGUE).toHaveLength(58);
     for (const e of CATALOGUE) expect(md).toContain(`(https://www.rushh.fr${e.path})`);
     expect(sitemap().map((e) => e.url)).toContain("https://www.rushh.fr/ressources");
   });
@@ -234,7 +234,7 @@ describe("catalogue /ressources (le Blog)", () => {
     expect(CATALOGUE.map((e) => e.path)).toContain(FEATURED_PATH);
   });
 
-  it("offers the three filters: all (55), guides (48), comparatifs (7)", () => {
+  it("offers the three filters: all (58), guides (48), comparatifs (10)", () => {
     expect(CATEGORIES.map((c) => c.label)).toEqual(["Guides & conseils", "Comparatifs"]);
     const by = (c: string) => CATALOGUE.filter((e) => e.category === c).map((e) => e.path).sort();
     expect(by("guides")).toEqual([
@@ -290,8 +290,11 @@ describe("catalogue /ressources (le Blog)", () => {
     expect(by("comparatifs")).toEqual([
       "/comparatif/standards-telephoniques-ia-immobilier",
       "/vs/airagent",
+      "/vs/aircall",
+      "/vs/allo",
       "/vs/fonio",
       "/vs/joe-ai",
+      "/vs/ringover",
       "/vs/tala",
       "/vs/vokai",
       "/vs/volubilimo",
@@ -417,8 +420,8 @@ describe("refonte éditoriale : règles communes aux pages au texte réécrit", 
   const bare = ARTICLES.filter((x) => x.bare && !PROTECTED.has(x.path));
   const wc = (md: string) => md.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").split(/\s+/).length;
 
-  it("covers the 38 rewritten pages (19 guides/comparisons + Joe AI + 15 new pages of 16 November + 3 of 21 December), all articles being now in the new format", () => {
-    expect(bare).toHaveLength(38);
+  it("covers the 41 rewritten pages (19 guides/comparisons + Joe AI + 15 new pages of 16 November + 3 of 21 December + 3 comparisons of 22 December), all articles being now in the new format", () => {
+    expect(bare).toHaveLength(41);
     expect(ARTICLES.every((x) => x.bare)).toBe(true);
   });
 
@@ -450,10 +453,10 @@ describe("refonte éditoriale : règles communes aux pages au texte réécrit", 
   });
 
   it("competitor pages cite the competitor's official site with a consultation date", () => {
-    for (const [p, host] of [["/vs/fonio", "fonio.ai"], ["/vs/volubilimo", "volubilimo.com"], ["/vs/airagent", "airagent.fr"], ["/vs/vokai", "vokai.fr"], ["/vs/joe-ai", "getjoe-ai.com"], ["/vs/tala", "tala-assistant.com"]]) {
+    for (const [p, host] of [["/vs/fonio", "fonio.ai"], ["/vs/volubilimo", "volubilimo.com"], ["/vs/airagent", "airagent.fr"], ["/vs/vokai", "vokai.fr"], ["/vs/joe-ai", "getjoe-ai.com"], ["/vs/tala", "tala-assistant.com"], ["/vs/aircall", "aircall.io"], ["/vs/ringover", "ringover.fr"], ["/vs/allo", "withallo.com"]]) {
       const md = articleToMarkdown(ARTICLES.find((x) => x.path === p)!);
       expect(md, p).toContain(host);
-      expect(md, p).toMatch(/consultée? le \d+ (octobre|novembre) 2026/);
+      expect(md, p).toMatch(/consultée? le \d+ (octobre|novembre|décembre) 2026/);
     }
   });
 });
@@ -517,6 +520,6 @@ describe("photos d'en-tête des articles", () => {
 
   it("covers every article except the brand comparisons, which use logo covers", () => {
     const without = ARTICLES.filter((a) => !ARTICLE_PHOTOS[a.path]).map((a) => a.path).sort();
-    expect(without).toEqual(["/comparatif/standards-telephoniques-ia-immobilier", "/vs/airagent", "/vs/fonio", "/vs/joe-ai", "/vs/tala", "/vs/vokai", "/vs/volubilimo"]);
+    expect(without).toEqual(["/comparatif/standards-telephoniques-ia-immobilier", "/vs/airagent", "/vs/aircall", "/vs/allo", "/vs/fonio", "/vs/joe-ai", "/vs/ringover", "/vs/tala", "/vs/vokai", "/vs/volubilimo"]);
   });
 });

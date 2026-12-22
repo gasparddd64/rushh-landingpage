@@ -75,6 +75,9 @@ const ORDER = [
   "/vs/airagent",
   "/vs/vokai",
   "/vs/tala",
+  "/vs/aircall",
+  "/vs/ringover",
+  "/vs/allo",
 ];
 
 function build(): CatalogueEntry[] {

@@ -74,6 +74,9 @@ Rushh is not a good fit for industries outside real estate, and does not replace
 - Rushh vs AirAgent (comparison, sourced and dated): https://www.rushh.fr/vs/airagent
 - Rushh vs VOKAI (comparison, sourced and dated): https://www.rushh.fr/vs/vokai
 - Rushh vs Tala (comparison, sourced and dated): https://www.rushh.fr/vs/tala
+- Rushh vs Aircall (comparison, sourced and dated): https://www.rushh.fr/vs/aircall
+- Rushh vs Ringover (comparison, sourced and dated): https://www.rushh.fr/vs/ringover
+- Rushh vs Allo (comparison, sourced and dated): https://www.rushh.fr/vs/allo
 - Guide, AI voice agent for real estate (how an agent answers an agency's calls, example, limits): https://www.rushh.fr/ressources/agent-vocal-ia-immobilier
 - Guide, tailor-made AI phone switchboard for an agency (what the team does for you: audit, rules, setup, tests, follow-up): https://www.rushh.fr/ressources/standard-telephonique-ia-sur-mesure-immobilier
 - Guide, conversational assistant for real estate: chatbot, voice agent or phone switchboard: https://www.rushh.fr/ressources/assistant-conversationnel-immobilier
